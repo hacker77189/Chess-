@@ -41,6 +41,4 @@ This project demonstrates proficiency in **frontend development**, algorithmic t
 
 ---
 
-## 🗂️ Project File Structure
-
 
